@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">
+    <!-- Автор та опис -->
+    <meta name="author" content="Ксенія">
+    <meta name="description" content="Самостійна робота">
+
+    <!-- Заголовок вкладки -->
+    <title>Альбоми Radiohead</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap" rel="stylesheet">
+
+    <!-- Іконка сайту -->
+     <link rel="icon" href="images/icos/main.ico" type="image/x-icon">
+
+    <!-- jQuery (для скриптів) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+
+    <body>
+        <!-- Шапка сайту -->
+        <header class="fade-in">
+        <!-- Логотип -->
+        <div class="logo fade-in">
+            <a href="index.html">
+                <img src="images/radiohead-logo.png" alt="Логотип">
+            </a>
+        </div>
+
+        <!-- Кнопка меню (для мобільної версії) -->
+        <div class="menu-btn fade-in" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Головне меню -->
+        <nav class="menu fade-in" id="menu">
+            <a href="index.html">Головна</a>
+
+            <!-- Випадаюче меню для альбомів -->
+            <div class="dropdown" id="albums-dropdown">
+                <a href="albums.html" class="dropbtn">Альбоми ▼</a>
+                <div class="dropdown-content">
+                    <a href="album1.html">Pablo Honey</a>
+                    <a href="album2.html">The Bends</a>
+                    <a href="album3.html">OK Computer</a>
+                    <a href="album4.html">Kid A</a>
+                    <a href="album5.html">Amnesiac</a>
+                    <a href="album6.html">Hail to the Thief</a>
+                    <a href="album7.html">In Rainbows</a>
+                    <a href="album8.html">The King of Limbs</a>
+                    <a href="album9.html">A Moon Shaped Pool</a>
+                </div>
+            </div>
+            <a href="members.html">Учасники</a>
+            <a href="aboutme.html">Про мене</a>
+        </nav>
+        </header>
+
+        <main>
+        <section class="albums-container fade-in">
+        <h1>АЛЬБОМИ RADIOHEAD</h1>
+        <div class="album-section">
+            <div class="album-info fade-in">
+                <p><Strong>(Натискаючи на обкладинки, ви перейдете на сторінку конкретного альбому, де можна дізнатися більше про нього та його пісні.)</Strong></p>                
+                <p>Англійський гурт <strong>Radiohead</strong> випустив 9 студійних альбомів, 2 концертні, 5 збірок, 7 мініальбомів, 32 сингли та 48 кліпів.</p>
+                <p>Дебют Pablo Honey (1993) із хітом “Creep” став платиновим, а The Bends (1995) — потрійно платиновим. Найуспішнішим став OK Computer (1997) з піснями “Paranoid Android”, “Karma Police” і “No Surprises”.</p>
+                <p>Далі вийшли Kid A (2000), Amnesiac (2001) і Hail to the Thief (2003), що очолили британські чарти. In Rainbows (2007) став новаторським — його можна було завантажити за будь-яку ціну.</p>
+                <p>Після The King of Limbs (2011) і A Moon Shaped Pool (2016) гурт перевидав OK Computer OKNOTOK (2017), випустив архів MiniDiscs [Hacked] (2019) та збірку Kid A Mnesia (2021). У 2025 році вийшов концертний альбом Hail to the Thief (Live Recordings 2003–2009).</p>
+            </div>
+            <!-- Сітка альбомів -->
+            <div class="album-grid fade-in">
+                <div class="album-item" onclick="location.href='album1.html'">
+                    <img src="images/covers/album1.jpg" alt="Pablo Honey">
+                    <span>Pablo Honey</span>
+                </div>
+                <div class="album-item" onclick="location.href='album2.html'">
+                    <img src="images/covers/album2.jpg" alt="The Bends">
+                    <span>The Bends</span>
+                </div>
+                <div class="album-item" onclick="location.href='album3.html'">
+                    <img src="images/covers/album3.jpg" alt="OK Computer">
+                    <span>OK Computer</span>
+                </div>
+                <div class="album-item" onclick="location.href='album4.html'">
+                    <img src="images/covers/album4.jpg" alt="Kid A">
+                    <span>Kid A</span>
+                </div>
+                <div class="album-item" onclick="location.href='album5.html'">
+                    <img src="images/covers/album5.jpg" alt="Amnesiac">
+                    <span>Amnesiac</span>
+                </div>
+                <div class="album-item" onclick="location.href='album6.html'">
+                    <img src="images/covers/album6.jpg" alt="Hail to the Thief">
+                    <span>Hail to the Thief</span>
+                </div>
+                <div class="album-item" onclick="location.href='album7.html'">
+                    <img src="images/covers/album7.png" alt="In Rainbows">
+                    <span>In Rainbows</span>
+                </div>
+                <div class="album-item" onclick="location.href='album8.html'">
+                    <img src="images/covers/album8.png" alt="The King of Limbs">
+                    <span>The King of Limbs</span>
+                </div>
+                <div class="album-item" onclick="location.href='album9.html'">
+                    <img src="images/covers/album9.jpg" alt="A Moon Shaped Pool">
+                    <span>A Moon Shaped Pool</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="site-footer fade-in">
+        <p>© 2025 Сайт виконаний Кокоєвою Ксенією. Всі права захищені.</p>
+        <p>
+            Email: <a href="mailto:kseniia.kokoieva.pp.2024@lpnu.ua">kseniia.kokoieva.pp.2024@lpnu.ua</a> | 
+            Телефон: <a href="tel:+38 097 600 05 71">+38 097 600 05 71</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>

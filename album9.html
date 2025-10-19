@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">
+    <!-- Автор та опис -->
+    <meta name="author" content="Ксенія">
+    <meta name="description" content="Самостійна робота">
+
+    <!-- Заголовок вкладки -->
+    <title>A Moon Shaped Pool</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap" rel="stylesheet">
+
+    <!-- Іконка сайту -->
+     <link rel="icon" href="images/icos/album9.ico" type="image/x-icon">
+
+    <!-- jQuery (для скриптів) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+
+    <body>
+        <!-- Шапка сайту -->
+        <header class="fade-in">
+        <!-- Логотип -->
+        <div class="logo fade-in">
+            <a href="index.html">
+                <img src="images/radiohead-logo.png" alt="Логотип">
+            </a>
+        </div>
+
+        <!-- Кнопка меню (для мобільної версії) -->
+        <div class="menu-btn fade-in" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Головне меню -->
+        <nav class="menu fade-in" id="menu">
+            <a href="index.html">Головна</a>
+
+            <!-- Випадаюче меню для альбомів -->
+            <div class="dropdown" id="albums-dropdown">
+                <a href="albums.html" class="dropbtn">Альбоми ▼</a>
+                <div class="dropdown-content">
+                    <a href="album1.html">Pablo Honey</a>
+                    <a href="album2.html">The Bends</a>   
+                    <a href="album3.html">OK Computer</a>   
+                    <a href="album4.html">Kid A</a>
+                    <a href="album5.html">Amnesiac</a>
+                    <a href="album6.html">Hail to the Thief</a>
+                    <a href="album7.html">In Rainbows</a> 
+                    <a href="album8.html">The King of Limbs</a>
+                </div>
+            </div>
+            <a href="members.html">Учасники</a>
+            <a href="aboutme.html">Про мене</a>
+        </nav>
+        </header>
+
+        <main>
+            <section class="album-container fade-in">
+            <h1 class="album-title fade-in">A Moon Shaped Pool</h1>
+            <div class="album-content fade-in">
+            <!-- Інформація про альбом -->    
+            <div class="album-info fade-in">
+                <p><strong>Рік випуску:</strong> 2016</p>
+                <p><strong>Жанр:</strong> Арт-рок, фолк, камерна музика (chamber), ембієнт, бароко-поп, пост-рок </p>
+                <p><strong>Опис:</strong> "A Moon Shaped Pool" — дев’ятий студійний альбом гурту Radiohead, випущений 8 травня 2016 року цифрово та 17 червня — фізично через XL Recordings. Продюсером став давній співпрацівник гурту Найджел Ґодріч.</p>
+                <p>Альбом записували у RAK Studios у Лондоні, власній студії в Оксфорді та La Fabrique у Франції. У ньому використано оркестрові та хорові аранжування Джонні Ґрінвуда, виконані London Contemporary Orchestra. До альбому увійшли старі пісні, зокрема “True Love Waits” і “Burn the Witch”. Тексти торкаються тем кліматичних змін, масової свідомості та розриву — багато хто пов’язав їх із розставанням Тома Йорка з дружиною. Обкладинку створив Стенлі Донвуд, піддаючи свої картини дії стихії.</p>
+                <p>Реліз супроводжувався кліпами на “Burn the Witch” і “Daydreaming”, загадковими онлайн-кампаніями та великим світовим туром (Гластонбері, Coachella). Виступ у Тель-Авіві спричинив суперечки через культурний бойкот Ізраїлю.</p>
+                <p>Альбом став одним із найкращих релізів десятиліття, отримав номінації на Mercury Prize і Греммі, очолив чарти кількох країн і здобув платинові сертифікати у Британії та Канаді.</p>
+            </div>
+
+            <!-- Обкладинка альбому -->
+            <div class="album-cover fade-in">
+                <a href="#spotify">
+                <img src="images/covers/album9.jpg" alt="A Moon Shaped Pool" id="album-img">
+                </a>
+                <div class="cover-caption">A Moon Shaped Pool (2016)</div>
+                <div class="cover-instruction">(натисніть на обкладинку, щоб слухати)</div>
+            </div>
+            </div>
+ 
+            <!-- Віджет Spotify -->
+            <div id="spotify" class="spotify-widget fade-in" style="border-radius:3px; overflow: hidden;">
+                <iframe
+                    src="https://open.spotify.com/embed/album/2ix8vWvvSp2Yo7rKMiWpkg?utm_source=generator"
+                    width="100%" height="352" frameborder="0" allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+                </iframe>
+            </div>
+            <!-- Кнопки переходу між альбомами -->
+            <div class="album-navigation fade-in">
+                <a href="album8.html" class="nav-btn prev-btn">← The King of Limbs</a>
+                <a href="" class="nav-btn next-btn hiddennext-btn"></a>
+            </div>
+        </section>
+        </main>
+
+    <!-- Футер -->
+    <footer class="site-footer fade-in">
+        <p>© 2025 Сайт виконаний Кокоєвою Ксенією. Всі права захищені.</p>
+        <p>
+            Email: <a href="mailto:kseniia.kokoieva.pp.2024@lpnu.ua">kseniia.kokoieva.pp.2024@lpnu.ua</a> | 
+            Телефон: <a href="tel:+38 097 600 05 71">+38 097 600 05 71</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>

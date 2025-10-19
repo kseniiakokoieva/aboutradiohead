@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">
+    <!-- Автор та опис -->
+    <meta name="author" content="Ксенія">
+    <meta name="description" content="Самостійна робота">
+
+    <!-- Заголовок вкладки -->
+    <title>Hail to the Thief</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap" rel="stylesheet">
+
+    <!-- Іконка сайту -->
+     <link rel="icon" href="images/icos/album6.ico" type="image/x-icon">
+
+    <!-- jQuery (для скриптів) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+
+    <body>
+        <!-- Шапка сайту -->
+        <header class="fade-in">
+        <!-- Логотип -->
+        <div class="logo fade-in">
+            <a href="index.html">
+                <img src="images/radiohead-logo.png" alt="Логотип">
+            </a>
+        </div>
+
+        <!-- Кнопка меню (для мобільної версії) -->
+        <div class="menu-btn fade-in" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Головне меню -->
+        <nav class="menu fade-in" id="menu">
+            <a href="index.html">Головна</a>
+
+            <!-- Випадаюче меню для альбомів -->
+            <div class="dropdown" id="albums-dropdown">
+                <a href="albums.html" class="dropbtn">Альбоми ▼</a>
+                <div class="dropdown-content">
+                    <a href="album1.html">Pablo Honey</a>
+                    <a href="album2.html">The Bends</a>   
+                    <a href="album3.html">OK Computer</a>   
+                    <a href="album4.html">Kid A</a>
+                    <a href="album5.html">Amnesiac</a>
+                    <a href="album7.html">In Rainbows</a>
+                    <a href="album8.html">The King of Limbs</a>
+                    <a href="album9.html">A Moon Shaped Pool</a>
+                </div>
+            </div>
+            <a href="members.html">Учасники</a>
+            <a href="aboutme.html">Про мене</a>
+        </nav>
+        </header>
+
+        <main>
+            <section class="album-container fade-in">
+            <h1 class="album-title fade-in">Hail to the Thief</h1>
+            <div class="album-content fade-in">
+            <!-- Інформація про альбом -->
+            <div class="album-info fade-in">
+                <p><strong>Рік випуску:</strong> 2003</p>
+                <p><strong>Жанр:</strong> Альтернативний рок, арт-рок, експериментальний рок, електронний рок</p>
+                <p><strong>Опис:</strong> "Hail to the Thief" — шостий студійний альбом британського гурту Radiohead, випущений 9 червня 2003 року лейблом Parlophone (у США — Capitol Records). Це був останній альбом гурту під контрактом із компанією EMI.</p>
+                <p>Після більш електронних альбомів Kid A (2000) і Amnesiac (2001) гурт прагнув більш живого звучання, поєднавши електроніку з роком. Більшість пісень була записана за два тижні в Лос-Анджелесі з продюсером Найджелом Ґодрічем. Том Йорк написав тексти під впливом політичної ситуації — обрання Джорджа Буша та «війни з терором», змішуючи політичні фрази з мотивами казок. Назва альбому є грою слів на американському гімні президента "Hail to the Chief".</p>
+                <p>Після витоку незавершеного матеріалу в мережу альбом дебютував на 1 місці у британських чартах і на 3 — у США. Він став платиновим у Британії та Канаді, а сингли "There There", "Go to Sleep" і "2 + 2 = 5" здобули популярність.</p>
+                <p>Попри успіх і номінацію на Греммі, учасники згодом визнали, що альбом вийшов занадто довгим і недопрацьованим. У 2025 році Йорк адаптував його музику для вистави Hamlet Hail to the Thief у Манчестері, а також вийшов концертний запис Hail to the Thief (Live Recordings 2003–2009).</p>
+            </div>
+
+            <!-- Обкладинка альбому -->
+            <div class="album-cover fade-in">
+                <a href="#spotify">
+                <img src="images/covers/album6.jpg" alt="Hail to the Thief" id="album-img">
+                </a>
+                <div class="cover-caption">Hail to the Thief (2003)</div>
+                <div class="cover-instruction">(натисніть на обкладинку, щоб слухати)</div>
+            </div>
+            </div>
+            
+            <!-- Віджет Spotify -->
+            <div id="spotify" class="spotify-widget fade-in" style="border-radius:3px; overflow: hidden;">
+                <iframe
+                    src="https://open.spotify.com/embed/album/5mzoI3VH0ZWk1pLFR6RoYy?utm_source=generator"
+                    width="100%" height="352" frameborder="0" allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+                </iframe>
+            </div>
+            <!-- Кнопки переходу між альбомами -->
+            <div class="album-navigation fade-in">
+                <a href="album5.html" class="nav-btn prev-btn">← Amnesiac</a>
+                <a href="album7.html" class="nav-btn next-btn">In Rainbows →</a>
+            </div>              
+        </section>
+        </main>
+
+    <!-- Футер -->
+    <footer class="site-footer fade-in">
+        <p>© 2025 Сайт виконаний Кокоєвою Ксенією. Всі права захищені.</p>
+        <p>
+            Email: <a href="mailto:kseniia.kokoieva.pp.2024@lpnu.ua">kseniia.kokoieva.pp.2024@lpnu.ua</a> | 
+            Телефон: <a href="tel:+38 097 600 05 71">+38 097 600 05 71</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>

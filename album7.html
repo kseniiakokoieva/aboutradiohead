@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">
+    <!-- Автор та опис -->
+    <meta name="author" content="Ксенія">
+    <meta name="description" content="Самостійна робота">
+
+    <!-- Заголовок вкладки -->
+    <title>In Rainbows</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap" rel="stylesheet">
+
+    <!-- Іконка сайту -->
+     <link rel="icon" href="images/icos/album7.ico" type="image/x-icon">
+
+    <!-- jQuery (для скриптів) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+
+    <body>
+        <!-- Шапка сайту -->
+        <header class="fade-in">
+        <!-- Логотип -->
+        <div class="logo fade-in">
+            <a href="index.html">
+                <img src="images/radiohead-logo.png" alt="Логотип">
+            </a>
+        </div>
+
+        <!-- Кнопка меню (для мобільної версії) -->
+        <div class="menu-btn fade-in" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Головне меню -->
+        <nav class="menu fade-in" id="menu">
+            <a href="index.html">Головна</a>
+
+            <!-- Випадаюче меню для альбомів -->
+            <div class="dropdown" id="albums-dropdown">
+                <a href="albums.html" class="dropbtn">Альбоми ▼</a>
+                <div class="dropdown-content">
+                    <a href="album1.html">Pablo Honey</a>
+                    <a href="album2.html">The Bends</a>   
+                    <a href="album3.html">OK Computer</a>   
+                    <a href="album4.html">Kid A</a>
+                    <a href="album5.html">Amnesiac</a>
+                    <a href="album6.html">Hail to the Thief</a>
+                    <a href="album8.html">The King of Limbs</a>
+                    <a href="album9.html">A Moon Shaped Pool</a>
+                </div>
+            </div>
+            <a href="members.html">Учасники</a>
+            <a href="aboutme.html">Про мене</a>
+        </nav>
+        </header>
+
+        <main>
+            <section class="album-container fade-in">
+            <h1 class="album-title fade-in">In Rainbows</h1>
+            <div class="album-content fade-in">
+            <!-- Інформація про альбом -->
+            <div class="album-info fade-in">
+                <p><strong>Рік випуску:</strong> 2007</p>
+                <p><strong>Жанр:</strong> Альтернативний рок, арт-рок, експериментальний рок, арт-поп, електроніка</p>
+                <p><strong>Опис:</strong> "In Rainbows" — сьомий студійний альбом британського гурту Radiohead, самостійно випущений 10 жовтня 2007 року у форматі завантаження, а згодом — через XL Recordings (3 грудня) та TBD Records у США (1 січня 2008). Це був перший альбом після завершення контракту з EMI.</p>
+                <p>Робота над альбомом почалася у 2005 році. Після невдалих сесій зі Спайком Стентом гурт повернувся до продюсера Найджела Ґодріча. Запис проходив у кількох студіях Британії. Тематика пісень стала більш особистою, на відміну від політичних мотивів попередніх робіт.</p>
+                <p>Radiohead випустили альбом на власному сайті без реклами, дозволивши слухачам самостійно визначити ціну — це викликало великий резонанс і стало революційним кроком у музичній індустрії.</p>
+                <p>Альбом підтримали сингли "Jigsaw Falling into Place" і "Nude", вебтрансляції та світове турне. In Rainbows очолив чарти Великої Британії та США, продавшись понад 3 мільйони копій. Він отримав платинові та золоті сертифікати й дві премії Греммі, зокрема за Найкращий альтернативний альбом. Багато видань визнали In Rainbows одним із найкращих альбомів 2000-х і включили його до списку 500 найвеличніших альбомів усіх часів за версією Rolling Stone.</p>
+            </div>
+
+            <!-- Обкладинка альбому -->
+            <div class="album-cover fade-in">
+                <a href="#spotify">
+                <img src="images/covers/album7.png" alt="In Rainbows" id="album-img">
+                </a>
+                <div class="cover-caption">In Rainbows (2007)</div>
+                <div class="cover-instruction">(натисніть на обкладинку, щоб слухати)</div>
+            </div>
+            </div>
+ 
+            <!-- Віджет Spotify -->
+            <div id="spotify" class="spotify-widget fade-in" style="border-radius:3px; overflow: hidden;">
+                <iframe
+                    src="https://open.spotify.com/embed/album/5vkqYmiPBYLaalcmjujWxK?utm_source=generator"
+                    width="100%" height="352" frameborder="0" allowfullscreen=""
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+                </iframe>
+            </div>
+            <!-- Кнопки переходу між альбомами -->
+            <div class="album-navigation fade-in">
+                <a href="album6.html" class="nav-btn prev-btn">← Hail to the Thief</a>
+                <a href="album8.html" class="nav-btn next-btn">The King of Limbs →</a>
+            </div>                   
+        </section>
+        </main>
+
+    <!-- Футер -->
+    <footer class="site-footer fade-in">
+        <p>© 2025 Сайт виконаний Кокоєвою Ксенією. Всі права захищені.</p>
+        <p>
+            Email: <a href="mailto:kseniia.kokoieva.pp.2024@lpnu.ua">kseniia.kokoieva.pp.2024@lpnu.ua</a> | 
+            Телефон: <a href="tel:+38 097 600 05 71">+38 097 600 05 71</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>

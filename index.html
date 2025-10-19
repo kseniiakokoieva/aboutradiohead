@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">
+    <!-- Автор та опис -->
+    <meta name="author" content="Ксенія">
+    <meta name="description" content="Самостійна робота">
+
+    <!-- Заголовок вкладки -->
+    <title>Everything in Its Right Place</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap" rel="stylesheet">  
+
+    <!-- Іконка сайту -->
+     <link rel="icon" href="images/icos/main.ico" type="image/x-icon">
+
+    <!-- jQuery (для скриптів) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+
+    <body>
+        <!-- Шапка сайту -->
+        <header class="fade-in">
+        <!-- Логотип -->
+        <div class="logo fade-in">
+            <a href="index.html">
+                <img src="images/radiohead-logo.png" alt="Логотип">
+            </a>
+        </div>
+
+        <!-- Кнопка меню (для мобільної версії) -->
+        <div class="menu-btn fade-in" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Головне меню -->
+        <nav class="menu fade-in" id="menu">
+            <a href="index.html">Головна</a>
+
+            <!-- Випадаюче меню для альбомів -->
+            <div class="dropdown" id="albums-dropdown">
+                <a href="albums.html" class="dropbtn">Альбоми ▼</a>
+                <div class="dropdown-content">
+                    <a href="album1.html">Pablo Honey</a>
+                    <a href="album2.html">The Bends</a>
+                    <a href="album3.html">OK Computer</a>
+                    <a href="album4.html">Kid A</a>
+                    <a href="album5.html">Amnesiac</a>
+                    <a href="album6.html">Hail to the Thief</a>
+                    <a href="album7.html">In Rainbows</a>
+                    <a href="album8.html">The King of Limbs</a>
+                    <a href="album9.html">A Moon Shaped Pool</a>
+                </div>
+            </div>
+            <a href="members.html">Учасники</a>
+            <a href="aboutme.html">Про мене</a>
+        </nav>
+        </header>
+
+        <main>
+        <!-- Контейнер (про гурт) -->
+        <section class="container fade-in" id="about-band">
+            <!-- Галерея-карусель -->
+            <div class="carousel-container fade-in">
+            <div class="carousel-track">
+                <div class="slide">
+                    <img src="images/mainpage/carousel1.png" alt="Thom Yorke, La Fabrique, France, 2015">
+                    <div class="caption">Том Йорк, La Fabrique, Франція, 2015</div>
+                </div>
+                <div class="slide">
+                    <img src="images/mainpage/carousel2.png" alt="Ed O’Brien, Glastonbury, 2011">
+                    <div class="caption">Ед О'Браєн, Гластонбері, 2011</div>
+                </div>
+                <div class="slide">
+                    <img src="images/mainpage/carousel3.png" alt="Somerset beach, 2006">
+                    <div class="caption">Пляж Сомерсет, 2006</div>
+                </div>
+                <div class="slide">
+                    <img src="images/mainpage/carousel4.png" alt="Thom Yorke, US, c2016">
+                    <div class="caption">Том Йорк, США, приблизно 2016 р.</div>
+                </div>
+                <div class="slide">
+                    <img src="images/mainpage/carousel5.png" alt="Jonny Greenwood, Chile, 2018">
+                    <div class="caption">Джонні Грінвуд, Чилі, 2018</div>
+                </div>
+            </div>
+                <a class="prev">&#10094;</a>
+                <a class="next">&#10095;</a>
+            </div>
+
+            <div class="text-block fade-in">
+                <h2>RADIOHEAD</h2>
+                <p><strong>Radiohead</strong> — англійський рок-гурт, заснований у 1985 році в Абінгдоні. До складу входять Том Йорк, брати Джонні і Колін Грінвуд, Ед О’Браєн та Філіп Селвей. Гурт відомий експериментальним підходом та впливом на альтернативний рок.</p>
+                <p>Випустили 9 студійних альбомів, серед яких Pablo Honey, The Bends, OK Computer, Kid A, Amnesiac, Hail to the Thief, In Rainbows, The King of Limbs, A Moon Shaped Pool. Деякі альбоми містять електронні та оркестрові елементи, а сингли "Creep", "Paranoid Android", "Karma Police" та "Nude" здобули світову популярність.</p>
+                <p>До 2011 року гурт продав понад 30 млн альбомів, отримав 6 Grammy, 4 Ivor Novello, 5 номінацій Mercury Prize. Rolling Stone включив Radiohead у 100 найвеличніших артистів, а в 2019 році вони були введені до Rock and Roll Hall of Fame.</p>
+            </div>
+        </section>
+
+        <!-- Контейнер (місце створення гурту) -->
+        <section class="container fade-in" id="location">
+            <div class="text-block fade-in">
+                <h3>МІСЦЕ СТВОРЕННЯ ГУРТУ</h3>
+                <p>
+                    <strong>Radiohead</strong> утворилися 1985 року в Абінгдоні як гурт <strong>On a Friday</strong>. Том Йорк став головним автором пісень, а решта учасників обирала інструменти, щоб грати разом. Після успішних демозаписів гурт підписав контракт із EMI 1991 року та змінив назву на <strong>Radiohead</strong>, взяту з пісні Talking Heads. Назва символізує сприйняття інформації та реакцію на оточення.
+                </p>
+            </div>
+            <!-- Карта -->
+            <div class="map-block fade-in">
+                <iframe 
+                    src="https://www.google.com/maps?q=Abingdon,+England&output=embed"
+                    allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Контейнер 3 (відео-кліп) -->
+        <section class="container fade-in" id="video">
+            <!-- Відео -->
+            <div class="video-block fade-in">
+                <iframe 
+                    src="https://www.youtube.com/embed/Q888PBtrWc0?si=J8joJ_G7RTVO-Loj"
+                    title="Weird Fishes/Arpeggi"
+                    frameborder="0"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="text-block fade-in">
+                <h2>Weird Fishes/Arpeggi – Live From The Basement</h2>
+                <p><strong>Radiohead – Weird Fishes/Arpeggi – Live From The Basement</strong> — це потужна та атмосферна інтерпретація пісні з альбому In Rainbows, записана під час сесії In Rainbows – From the Basement. У цьому виступі гурт демонструє свою майстерність у створенні гіпнотичного звуку, поєднуючи складні арпеджіо з мінімалістичними ритмами та емоційним вокалом Тома Йорка.</p>
+                <p>Ця версія пісні була записана в квітні 2008 року в The Hospital Club у Лондоні, під керівництвом продюсера Найджела Ґодріча. Вона стала частиною відеоальбому In Rainbows – From the Basement, який був випущений у червні 2008 року та пізніше став доступним на YouTube у 2020 році.</p>
+            </div>
+        </section>
+
+        <!-- Контейнер 4 (тур) -->
+        <section class="container fade-in" id="tour">
+            <div class="text-block fade-in">
+                <h3>ПРО ТУР</h3>
+                <p>
+                   У листопаді та грудні 2025 року Radiohead вирушать у свій перший тур за сім років, давши 20 концертів у п’яти європейських містах: Мадриді, Болоньї, Лондоні, Копенгагені та Берліні.
+                </p>
+                <p>
+                    Тур стане першим великим виступом гурту після A Moon Shaped Pool (2018). Концерти проходитимуть у форматі «резиденцій», кілька днів поспіль у кожному місті. Це повернення гурту на сцену після семирічної перерви, під час якої учасники займалися сольними проєктами, зокрема Том Йорк і Джонні Ґрінвуд створили The Smile.
+                </p>
+                <p>
+                    <a href="https://radiohead.com/" class="no-style"><strong>Перейти на офіційний сайт гурту ➚</strong></a>
+                </p>
+            </div>   
+            <!-- Календар -->
+            <div class="calendar-block fade-in">
+                <h3 class="calendar-title">Radiohead Тур 2025</h3>
+                <div class="calendar-header">
+                    <button id="prevMonth">&lt;</button>
+                    <span id="monthYear"></span>
+                    <button id="nextMonth">&gt;</button>
+                </div>
+                <div class="calendar" id="calendar"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="site-footer fade-in">
+        <p>© 2025 Сайт виконаний Кокоєвою Ксенією. Всі права захищені.</p>
+        <p>
+            Email: <a href="mailto:kseniia.kokoieva.pp.2024@lpnu.ua">kseniia.kokoieva.pp.2024@lpnu.ua</a> | 
+            Телефон: <a href="tel:+38 097 600 05 71">+38 097 600 05 71</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+    <meta charset="UTF-8">
+    <!-- Автор та опис -->
+    <meta name="author" content="Ксенія">
+    <meta name="description" content="Самостійна робота">
+
+    <!-- Заголовок вкладки -->
+    <title>Про мене</title>
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap" rel="stylesheet">
+
+    <!-- Підключення іконкових шрифтів -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />    
+
+    <!-- Іконка сайту -->
+     <link rel="icon" href="images/icos/aboutme.ico" type="image/x-icon">
+
+    <!-- jQuery (для скриптів) -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    </head>
+
+    <body>
+        <!-- Шапка сайту -->
+        <header class="fade-in">
+        <!-- Логотип -->
+        <div class="logo fade-in">
+            <a href="index.html">
+                <img src="images/radiohead-logo.png" alt="Логотип">
+            </a>
+        </div>
+
+        <!-- Кнопка меню (для мобільної версії) -->
+        <div class="menu-btn fade-in" id="menu-btn">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+        <!-- Головне меню -->
+        <nav class="menu fade-in" id="menu">
+            <a href="index.html">Головна</a>
+
+            <!-- Випадаюче меню для альбомів -->
+            <div class="dropdown" id="albums-dropdown">
+                <a href="albums.html" class="dropbtn">Альбоми ▼</a>
+                <div class="dropdown-content">
+                    <a href="album1.html">Pablo Honey</a>
+                    <a href="album2.html">The Bends</a>
+                    <a href="album3.html">OK Computer</a>
+                    <a href="album4.html">Kid A</a>
+                    <a href="album5.html">Amnesiac</a>
+                    <a href="album6.html">Hail to the Thief</a>
+                    <a href="album7.html">In Rainbows</a>
+                    <a href="album8.html">The King of Limbs</a>
+                    <a href="album9.html">A Moon Shaped Pool</a>
+                </div>
+            </div>
+            <a href="members.html">Учасники</a>
+            <a href="aboutme.html">Про мене</a>
+        </nav>
+        </header>
+
+        <main>
+            <!-- Контейнер (Інформація про мене) -->
+            <section class="aboutme-container fade-in">
+                <h1 class="aboutme-title fade-in">Про мене</h1>
+
+                <div class="aboutme-content fade-in">
+                    <div class="aboutme-photo fade-in">
+                        <img src="images/aboutme.jpg" alt="My photo" id="aboutme-img">
+                    </div>
+                    <div class="aboutme-info fade-in">
+                    <p>Я Кокоєва Ксенія, студентка Львівської політехніки. В якості теми цього сайту я вибрала один із своїх улюблених гуртів, Radiohead.</p>
+                    <div class="aboutme-sociallinks fade-in">
+                    <h3> Посилання на мої соц.мережі:</h3>
+                    <div class="aboutme-sociallinks-row">
+                        <div class="telegram">
+                            <a href="https://t.me/taburet_a" target="_blank">
+                                <i class="fa-brands fa-telegram"></i> <strong>Telegram</strong>
+                            </a>
+                        </div>
+                        <div class="tiktok">
+                            <a href="https://www.tiktok.com/@taburet_a?_t=ZM-90gDZICbXo0&_r=1" target="_blank">
+                                <i class="fa-brands fa-tiktok"></i> <strong>TikTok</strong>
+                            </a>
+                        </div>
+                        <div class="instagram">
+                            <a href="https://www.instagram.com/taburet_aa?igsh=bW8ybmZmcmp2eHB3" target="_blank">
+                                <i class="fa-brands fa-instagram"></i> <strong>Instagram</strong>
+                            </a>
+                        </div>
+                    </div>
+                    </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Контейнер (Улюблена пісня) -->
+            <section class="aboutme-container fade-in">
+                <div class="aboutme-music fade-in">
+                    <h2>Моя улюблена пісня від гурту Radiohead</h2>
+                    <iframe src="https://open.spotify.com/embed/track/4wajJ1o7jWIg62YqpkHC7S?si=cb3c2b2498854d46" width="100%" height="100" frameborder="0" allow="encrypted-media" allowfullscreen></iframe>
+                </div>
+            </section>
+            
+            <!-- Контейнер (Карта з місцем навчання) -->
+            <section class="aboutme-container fade-in">
+                <div class="aboutme-map fade-in">
+                    <h2>Карта з місцем, де я навчаюсь:</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2573.362621034562!2d24.011861876889448!3d49.83564363143995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473add7a31f0dccd%3A0x9869cc7025bc8e3f!2z0J3QsNGG0ZbQvtC90LDQu9GM0L3QuNC5INGD0L3RltCy0LXRgNGB0LjRgtC10YIgItCb0YzQstGW0LLRgdGM0LrQsCDQn9C-0LvRltGC0LXRhdC90ZbQutCwIg!5e0!3m2!1suk!2sua!4v1757188579888!5m2!1suk!2sua" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>   
+            </section>
+        </main>
+
+        <!-- Футер -->
+        <footer class="site-footer fade-in">
+            <p>© 2025 Сайт виконаний Кокоєвою Ксенією. Всі права захищені.</p>
+            <p>
+                Email: <a href="mailto:kseniia.kokoieva.pp.2024@lpnu.ua">kseniia.kokoieva.pp.2024@lpnu.ua</a> | 
+                Телефон: <a href="tel:+38 097 600 05 71">+38 097 600 05 71</a>
+            </p>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
